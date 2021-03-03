@@ -23,7 +23,8 @@
   - https://www.alternativephotography.com/anthotypes-anthotype-process/
   - https://www.melaniek.co.uk/
 * bio plastics
-  - https://en.wikipedia.org/wiki/Cellulose_acetate
-  - [Turning paper into plastic](https://www.youtube.com/watch?v=yMG0yfGFJ00)
+  - cellulose acetate
+    - https://en.wikipedia.org/wiki/Cellulose_acetate
+    - [Turning paper into plastic](https://www.youtube.com/watch?v=yMG0yfGFJ00)
 
 * etc.
