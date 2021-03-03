@@ -9,6 +9,7 @@
 * Saša Spačal ( https://www.agapea.si/en/ )
 * Verena Friedrich ( http://heavythinking.org/ )
 * Heweig Weiser ( http://herwigweiser.net/ )
+* Philip Beesley ( http://www.philipbeesleyarchitect.com/ )
 * Julien Maire
 * Joseph beuys 
 * Rebecca Horn
