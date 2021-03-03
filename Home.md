@@ -2,4 +2,4 @@ A collection of resources, links, tutorials, and how-tos.
 
 * [Materials](Materials)
 * [Processes](Processes)
-* [Artistic positions](Artists)
+* [Artistic positions](Artistic-positions)
