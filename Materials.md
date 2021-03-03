@@ -3,6 +3,13 @@
 * fluidic systems
   - https://en.wikipedia.org/wiki/Fluidics
 * chemical systems
+* chemical computer
+  - https://en.wikipedia.org/wiki/Chemical_computer
+  - usov–Zhabotinsky (BZ) computer
+  - The Chemical Basis of Morphogenesis ( A. M. Turing ) 
+  - https://www.dna.caltech.edu/courses/cs191/paperscs191/turing.pdf
+* organic computing
+  - https://en.wikipedia.org/wiki/Organic_computing
 * raw minerals
 * crystals
 * plastics, polymers, waste
