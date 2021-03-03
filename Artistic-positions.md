@@ -15,5 +15,5 @@
 * panamarenko 
 * hans Haacke
 * Robert Rauschenberg + EAT
-- Neri Oxman
-- more to come
+* Neri Oxman (https://oxman.com/)
+* more to come
