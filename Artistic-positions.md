@@ -7,13 +7,13 @@
 * Anthony Hall ( http://www.antonyhall.net/ )
 * Martin Howse ( http://www.1010.co.uk/org/ )
 * Saša Spačal ( https://www.agapea.si/en/ )
-* http://heavythinking.org/
-* heweig weiser
-* julien maire
+* Verena Friedrich ( http://heavythinking.org/ )
+* Heweig Weiser ( http://herwigweiser.net/ )
+* Julien Maire
 * Joseph beuys 
-* rebecca horn
+* Rebecca Horn
 * panamarenko 
-* hans Haacke
+* Hans Haacke
 * Robert Rauschenberg + EAT
 * Neri Oxman ( https://oxman.com/ )
-* more to come
+* ...
