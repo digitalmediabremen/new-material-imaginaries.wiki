@@ -1,5 +1,9 @@
 *a growing list of materials*
 
+## general resources
+* test
+
+## materials
 * fluidic systems
   - https://en.wikipedia.org/wiki/Fluidics
 * chemical systems
