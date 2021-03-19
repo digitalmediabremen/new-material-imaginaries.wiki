@@ -4,3 +4,4 @@ A collection of resources, links, tutorials, and how-tos.
 * [Processes](Processes)
 * [Artistic positions](Artistic-positions)
 * Metamaterials
+* [Texts](Texts)
