@@ -10,6 +10,7 @@
 * Verena Friedrich ( http://heavythinking.org/ )
 * Heweig Weiser ( http://herwigweiser.net/ )
 * Philip Beesley ( http://www.philipbeesleyarchitect.com/ )
+* Henrik Menné ( http://tomchristoffersen.dk/artists/henrik-menn%C3%A9/ )
 * Julien Maire
 * Joseph beuys 
 * Rebecca Horn
