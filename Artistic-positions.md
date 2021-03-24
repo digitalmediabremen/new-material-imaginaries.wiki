@@ -16,6 +16,6 @@
 * Rebecca Horn
 * panamarenko 
 * Hans Haacke
-* Robert Rauschenberg + EAT
+* Robert Rauschenberg + EAT ( [little documentory about Mud Muse](https://www.youtube.com/watch?v=Tvt-VSgPd4c) ) 
 * Neri Oxman ( https://oxman.com/ )
 * ...
