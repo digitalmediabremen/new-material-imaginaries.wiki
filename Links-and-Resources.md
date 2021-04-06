@@ -1,1 +1,1 @@
-- Monoskop, a wiki for arts, media and humanities [link](https://monoskop.org/)
+- Monoskop, a wiki for arts, media and humanities [monoskop.org/](https://monoskop.org/)
