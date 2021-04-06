@@ -3,7 +3,7 @@ A collection of resources, links, tutorials, and how-tos accompanying the course
 
 * [Processes](Processes)
 * [Materials](Materials)
-* [Artistic positions](Artistic_positions)
-* [Texts and Books](Texts_and_Books)
+* [Artistic positions](Artistic-positions)
+* [Texts and Books](Texts-and-Books)
 * [Links and Resources](Links-and-Resources)
 
