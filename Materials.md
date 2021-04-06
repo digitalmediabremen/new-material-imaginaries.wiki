@@ -1,9 +1,9 @@
 *a growing list of materials*
 
 ## general resources
-* test
+* Material Archive by swiss and german design academies [materialarchiv.ch](https://materialarchiv.ch/)
 
-## specific materials
+## specific materialss
 * fluidic systems
   - https://en.wikipedia.org/wiki/Fluidics
 * chemical systems
