@@ -1,3 +1,8 @@
-A collection of resources, links, tutorials, and how-tos accompanign the course New Material Inaginaries SS 2021
+A collection of resources, links, tutorials, and how-tos accompanying the course New Material Inaginaries SS 2021
 
-(**IN THE MAKING**)
+
+* [Artistic_positions](Artistic_positions)
+Links and Resources
+Materials
+Processes
+Texts and Books
