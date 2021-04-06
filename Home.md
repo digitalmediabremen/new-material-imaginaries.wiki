@@ -1,4 +1,4 @@
-A collection of resources, links, tutorials, and how-tos accompanying the course New Material Inaginaries SS 2021
+A collection of *resources*, *links*, *tutorials*, and *how-tos* accompanying the course New Material Inaginaries SS 2021
 
 
 * [Materials and Processes](Materials-and-Processes)
