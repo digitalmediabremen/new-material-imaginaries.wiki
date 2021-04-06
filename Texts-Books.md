@@ -6,7 +6,7 @@
 - Gordon Pask: The Natural History of Networks (1960) reprinted in Self-Organizing Systems, London: Pergamon Press, 1960 [download pdf](https://www.pangaro.com/pask/Pask-1960-TheNaturalHistoryofNetworks.pdf)
 - Gordon Pask: Physical Analogues to the Growth of a Concept (1959) reprinted in Mechanisation of Thought Processes, London: HMSO, 1959 [download pdf](https://www.pangaro.com/pask/pask%20physical-analogues-to-growth-of-a-concept.pdf)
 - [Mitchell Whitelaw - Accretor: Generative materiality in the work of Driessens and Verstappen](https://mtchl.net/accretor-generative-materiality-in-the-work-of-driessens-and-verstappen/)
-
+- An Evolutionary Architecture by John Frazer THEMES VII [link](https://issuu.com/aaschool/docs/an-evolutionary-architecture-webocr)
 
 
 *Books*
