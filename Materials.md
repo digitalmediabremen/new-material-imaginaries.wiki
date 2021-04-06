@@ -6,6 +6,8 @@
 ## specific materialss
 * fluidic systems
   - https://en.wikipedia.org/wiki/Fluidics
+  - laminar flow / reversible fluids [video](https://www.youtube.com/watch?v=p08_KlTKP50)
+  - mercury beating heart [link](https://www.youtube.com/watch?v=m6631u7d4E0)
 * chemical systems
 * chemical computer
   - https://en.wikipedia.org/wiki/Chemical_computer
