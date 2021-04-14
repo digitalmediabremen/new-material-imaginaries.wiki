@@ -12,6 +12,7 @@
 * Philip Beesley ( http://www.philipbeesleyarchitect.com/ )
 * Henrik Menné ( http://tomchristoffersen.dk/artists/henrik-menn%C3%A9/ )
 * AnneMarie Maes ( https://annemariemaes.net/ )
+* Liang SHaoji
 * Julien Maire
 * Joseph beuys 
 * Rebecca Horn
