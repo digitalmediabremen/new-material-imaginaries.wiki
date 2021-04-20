@@ -13,6 +13,7 @@
 * Henrik Menné ( http://tomchristoffersen.dk/artists/henrik-menn%C3%A9/ )
 * AnneMarie Maes ( https://annemariemaes.net/ )
 * Kerstin Ergenzinger ( https://www.nodegree.de/ ) 
+* Špela Petrič ( www.spelapetric.org )
 * Liang SHaoji
 * Julien Maire
 * Joseph beuys 
